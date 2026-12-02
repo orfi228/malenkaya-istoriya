@@ -3,6 +3,8 @@ import { useEffect, useRef, useState } from "react";
 const tracks = [
   { title: "Этот момент", src: "/music/etot-moment.mp3" },
   { title: "Твои глаза", src: "/music/tvoi-glaza.mp3" },
+  { title: "Рядом с тобой", src: "/music/ryadom-s-toboy.mp3" },
+  { title: "24 на 7", src: "/music/24-na-7.mp3" },
 ];
 
 export function MusicControl({ reading }: { reading: boolean }) {
